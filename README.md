@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Cristina Vatanabe — Análise de Dados, Operações e Supply Chain" width="100%">
+<img src="assets/banner.svg" alt="Cristina Vatanabe — Análise de Dados e Business Intelligence" width="100%">
 
 <br>
 
@@ -106,11 +106,8 @@ Tenho curiosidade sobre como cultura, comportamento, tecnologia e consumo se con
 
 ### 📬 Vamos conversar?
 
-Disponível em tempo integral, nos modelos presencial, híbrido ou remoto, em São Paulo/SP.
+Se algum projeto despertou sua curiosidade, ou se você quer trocar ideias sobre dados e análise, é só me chamar pelos botões no topo desta página. Vou adorar conversar! 🌙
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-cristinavatanabe-F4B6C2?style=flat-square&labelColor=2D2440)](https://linkedin.com/in/cristinavatanabe)
-[![E-mail](https://img.shields.io/badge/E--mail-cristina.vatanabe@gmail.com-F4B6C2?style=flat-square&labelColor=2D2440)](mailto:cristina.vatanabe@gmail.com)
-
-<sub>🌙 Todo bom dado começa com uma boa pergunta.</sub>
+<sub>Todo bom dado começa com uma boa pergunta. Qual é a sua?</sub>
 
 </div>
