@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 320" width="1000" height="320" role="img" aria-labelledby="t d">
+  <title id="t">Cristina Vatanabe — Analista de Dados Júnior</title>
+  <desc id="d">Banner com céu noturno, lua, um gato sentado sobre um gráfico de barras e pétalas de sakura caindo.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1A1530"/>
+      <stop offset="0.65" stop-color="#3B2750"/>
+      <stop offset="1" stop-color="#7A4A6B"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FFE9C9" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#FFE9C9" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F4B6C2"/>
+      <stop offset="1" stop-color="#C98BA6"/>
+    </linearGradient>
+    <path id="petal" d="M0,0 C3,-7 12,-6 11,1 C10,8 3,9 0,0Z"/>
+    <clipPath id="round"><rect width="1000" height="320" rx="18"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#round)">
+    <rect width="1000" height="320" fill="url(#sky)"/>
+
+    <!-- estrelas -->
+    <g fill="#FFF8F0">
+      <circle cx="610" cy="34" r="1.4" opacity=".8"><animate attributeName="opacity" values=".3;1;.3" dur="4s" repeatCount="indefinite"/></circle>
+      <circle cx="690" cy="62" r="1" opacity=".6"/>
+      <circle cx="740" cy="26" r="1.6" opacity=".9"><animate attributeName="opacity" values=".4;1;.4" dur="5s" repeatCount="indefinite"/></circle>
+      <circle cx="960" cy="48" r="1.2" opacity=".7"/>
+      <circle cx="930" cy="110" r="1" opacity=".6"><animate attributeName="opacity" values=".2;.9;.2" dur="6s" repeatCount="indefinite"/></circle>
+      <circle cx="560" cy="90" r="1" opacity=".5"/>
+      <circle cx="470" cy="30" r="1.2" opacity=".6"/>
+      <circle cx="360" cy="18" r="1" opacity=".5"/>
+      <circle cx="250" cy="36" r="1.3" opacity=".7"><animate attributeName="opacity" values=".3;1;.3" dur="7s" repeatCount="indefinite"/></circle>
+      <circle cx="140" cy="20" r="1" opacity=".5"/>
+      <circle cx="40" cy="44" r="1.2" opacity=".6"/>
+    </g>
+
+    <!-- lua -->
+    <circle cx="852" cy="100" r="120" fill="url(#glow)"/>
+    <circle cx="852" cy="100" r="54" fill="#FFF1DC"/>
+    <circle cx="836" cy="86" r="9" fill="#F2DCC0" opacity=".7"/>
+    <circle cx="872" cy="118" r="6" fill="#F2DCC0" opacity=".6"/>
+
+    <!-- colinas -->
+    <path d="M0,320 L0,262 Q120,222 240,256 T480,250 T720,258 T1000,236 L1000,320Z" fill="#241A3A" opacity=".9"/>
+
+    <!-- gráfico de barras -->
+    <g>
+      <rect x="650" y="254" width="36" height="46" rx="5" fill="url(#bar)" opacity=".75"/>
+      <rect x="696" y="230" width="36" height="70" rx="5" fill="url(#bar)" opacity=".8"/>
+      <rect x="742" y="244" width="36" height="56" rx="5" fill="url(#bar)" opacity=".85"/>
+      <rect x="788" y="202" width="36" height="98" rx="5" fill="url(#bar)" opacity=".9"/>
+      <rect x="834" y="170" width="36" height="130" rx="5" fill="url(#bar)"/>
+      <polyline points="668,254 714,230 760,244 806,202 852,170" fill="none" stroke="#E8C27A" stroke-width="2" stroke-dasharray="5 5" opacity=".9"/>
+      <g fill="#E8C27A">
+        <circle cx="668" cy="254" r="3"/><circle cx="714" cy="230" r="3"/><circle cx="760" cy="244" r="3"/><circle cx="806" cy="202" r="3"/>
+      </g>
+    </g>
+
+    <!-- gato sentado na barra mais alta -->
+    <g fill="#120D22">
+      <ellipse cx="852" cy="158" rx="17" ry="14"/>
+      <circle cx="852" cy="134" r="12"/>
+      <polygon points="841,130 842,113 852,123"/>
+      <polygon points="863,130 862,113 852,123"/>
+      <path d="M867,166 C886,166 890,146 882,139" fill="none" stroke="#120D22" stroke-width="5" stroke-linecap="round">
+        <animate attributeName="d" values="M867,166 C886,166 890,146 882,139;M867,166 C888,168 896,152 890,143;M867,166 C886,166 890,146 882,139" dur="4s" repeatCount="indefinite"/>
+      </path>
+    </g>
+
+    <!-- texto -->
+    <g font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif">
+      <text x="56" y="128" font-size="52" font-weight="700" fill="#FFF8F0">Cristina <tspan fill="#F4B6C2">Vatanabe</tspan></text>
+      <rect x="56" y="146" width="64" height="3" rx="1.5" fill="#E8C27A"/>
+      <text x="56" y="188" font-size="24" fill="#FADADD">Analista de Dados Júnior</text>
+      <text x="56" y="218" font-size="15" fill="#CFC3E6">Do planejamento da produção à análise de dados</text>
+
+      <g font-size="13" fill="#FFF8F0" text-anchor="middle">
+        <rect x="56" y="240" width="56" height="28" rx="14" fill="#FFFFFF" fill-opacity=".1" stroke="#F4B6C2" stroke-opacity=".55"/>
+        <text x="84" y="259">SQL</text>
+        <rect x="120" y="240" width="84" height="28" rx="14" fill="#FFFFFF" fill-opacity=".1" stroke="#F4B6C2" stroke-opacity=".55"/>
+        <text x="162" y="259">Power BI</text>
+        <rect x="212" y="240" width="76" height="28" rx="14" fill="#FFFFFF" fill-opacity=".1" stroke="#F4B6C2" stroke-opacity=".55"/>
+        <text x="250" y="259">Python</text>
+        <rect x="296" y="240" width="64" height="28" rx="14" fill="#FFFFFF" fill-opacity=".1" stroke="#F4B6C2" stroke-opacity=".55"/>
+        <text x="328" y="259">Excel</text>
+      </g>
+    </g>
+
+    <!-- pétalas de sakura -->
+    <g transform="translate(20,0)"><g><use href="#petal" fill="#F4B6C2" opacity=".85" transform="scale(1.1)"/><animateMotion dur="15s" begin="-4s" repeatCount="indefinite" path="M0,-20 C40,80 -20,180 30,340"/></g></g>
+    <g transform="translate(560,0)"><g><use href="#petal" fill="#FADADD" opacity=".8"/><animateMotion dur="13s" begin="-9s" repeatCount="indefinite" path="M0,-20 C-30,90 40,190 -10,340"/></g></g>
+    <g transform="translate(640,0)"><g><use href="#petal" fill="#F4B6C2" opacity=".9" transform="scale(1.3)"/><animateMotion dur="17s" begin="-2s" repeatCount="indefinite" path="M0,-20 C50,70 -40,170 20,340"/></g></g>
+    <g transform="translate(780,0)"><g><use href="#petal" fill="#FADADD" opacity=".85"/><animateMotion dur="12s" begin="-7s" repeatCount="indefinite" path="M0,-20 C-40,100 30,200 -20,340"/></g></g>
+    <g transform="translate(930,0)"><g><use href="#petal" fill="#F4B6C2" opacity=".85" transform="scale(1.2)"/><animateMotion dur="16s" begin="-11s" repeatCount="indefinite" path="M0,-20 C30,90 -50,190 10,340"/></g></g>
+    <g transform="translate(975,0)"><g><use href="#petal" fill="#FADADD" opacity=".8"/><animateMotion dur="14s" begin="-5s" repeatCount="indefinite" path="M0,-20 C-30,80 20,180 -30,340"/></g></g>
+    <g transform="translate(450,0)"><g><use href="#petal" fill="#F4B6C2" opacity=".6"/><animateMotion dur="19s" begin="-13s" repeatCount="indefinite" path="M0,-20 C30,100 -30,200 20,340"/></g></g>
+  </g>
+</svg>
