@@ -13,7 +13,7 @@
 
 | | |
 | :-- | :-- |
-| 🎯 **Foco** | Análise de Dados e BI, com 5 anos de experiência em operações, supply chain e dados de produção. Aberta a oportunidades em diferentes setores, com interesse especial em varejo, beleza e pet. |
+| 🎯 **Foco** | Análise de Dados e BI, com 5 anos de experiência em Planejamento e Controle da Produção. Aberta a oportunidades em diferentes setores, com interesse especial em varejo, beleza e pet. |
 | 🧰 **Stack** | SQL · Power BI · Python (Pandas, NumPy, Matplotlib, SciPy) · Excel |
 | 📊 **Destaque** | Análise exploratória de ~99 mil pedidos de e-commerce (Olist) com CRISP-DM |
 | 🎓 **Formação** | Engenharia de Produção · MBA em PCP · Pós em Análise Estratégica de Dados (em andamento) |
@@ -23,18 +23,22 @@
 
 ## 🌸 Sobre mim
 
-Oi, eu sou a Cristina! Sou engenheira de produção e passei cinco anos no PCP de indústrias de cosméticos e alimentos, onde forecast, estoque, capacidade e prazo precisam fechar a conta todos os dias. Nesse ritmo aprendi a trabalhar com dados imperfeitos, validar a informação com quem opera e transformar números em decisão. Agora estou fazendo disso a minha profissão, na pós em Análise Estratégica de Dados (IFMG) e no Bootcamp da Generation Brasil.
+Olá! Eu sou a Cristina 👋
 
-Fora do trabalho, a minha curiosidade é bem eclética. Sou apaixonada por **skincare** (e por entender o que está por trás de um bom produto), por **gatos** (sou voluntária em uma ONG de causa animal) e pela **cultura e história do Japão e da Coreia**. Cresci com anime, J-pop e K-pop, curto mundos de fantasia como os de Tolkien e estudo melhor com violino e piano ao fundo. Já me arrisquei no piano, no violão e até em um curso de nail art, e jogo Age of Empires e Warcraft com muito entusiasmo, embora com resultados discutíveis 😅. Também adoro comida japonesa e brasileira, nessa ordem de empate.
+Sou formada em Engenharia de Produção e estou construindo minha trajetória na área de Dados, conectando minha experiência em Planejamento e Controle da Produção (PCP) ao desenvolvimento de soluções analíticas e de Business Intelligence.
 
-Gosto de aprender cruzando áreas, como estatística, modelos mentais e filosofia (estou lendo *O Mito de Sísifo* em um grupo de leitura). Por isso beleza e pet me atraem tanto: misturam comportamento de consumo, sazonalidade e cadeia de suprimentos, exatamente onde a minha vivência de produção faz diferença.
+Ao longo da minha experiência profissional, trabalhei com planejamento, indicadores, controle de recursos, análise de informações e acompanhamento de processos nos segmentos de cosméticos e alimentos. Essa vivência me ensinou a olhar além dos números: entender o contexto, identificar problemas e buscar informações que apoiem decisões.
 
 <img src="assets/divider.svg" alt="" width="100%">
+
+## 🎯 Onde quero chegar
+
+Meu objetivo de curto prazo é atuar como Analista de Dados ou BI, contribuindo com minha experiência de negócio enquanto continuo aprofundando minhas competências técnicas.
 
 ## 📂 Projetos
 
 ### 📊 Desempenho de vendas em e-commerce (Olist)
-**[Ver repositório](https://github.com/cristina-vatanabe/olist-analise-vendas)** <!-- ✏️ ajustar o link do repositório -->
+**[Ver repositório](https://github.com/cristina-vatanabe/olist-analise-exploratoria-vendas)** 
 
 Projeto em dupla desenvolvido no **1º semestre da pós-graduação em Análise Estratégica de Dados (IFMG)**, para colocar em prática o que foi aprendido em **Introdução à Pesquisa em Análise Estratégica de Dados**, **Introdução à Probabilidade e Estatística** e **Python para Análise Estratégica de Dados**.
 
@@ -91,6 +95,12 @@ O que o PCP me ensinou já é, na prática, trabalho de dados:
 - **2027** · Conclusão do Bootcamp (jan) e da pós em Análise Estratégica de Dados (out), ambas previstas
 
 <img src="assets/divider.svg" alt="" width="100%">
+
+## 🌸 Além dos dados
+
+Fora do universo profissional, gosto de skincare, cultura japonesa e coreana, animes, tecnologia, inteligência artificial e, principalmente, gatos.
+
+Tenho curiosidade sobre como cultura, comportamento, tecnologia e consumo se conectam. São interesses que também alimentam minha vontade de explorar novos mercados e encontrar aplicações interessantes para os dados.
 
 <div align="center">
 
